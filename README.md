@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_most developers debug their code, but you're debugging reality itself, how delightful._
+_The tea's cold but the code compiles, which is funnier._
 
 <!-- ORACLE:END -->
 
