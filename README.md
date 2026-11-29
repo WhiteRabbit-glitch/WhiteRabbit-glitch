@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_The tea's cold but the code compiles, which is funnier._
+_Your commits are like tea parties: everyone's mad and nothing makes sense._
 
 <!-- ORACLE:END -->
 
