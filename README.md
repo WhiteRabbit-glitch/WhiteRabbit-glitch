@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_Your commits are like tea parties: everyone's mad and nothing makes sense._
+_your code compiles but i can taste the fear in the git history._
 
 <!-- ORACLE:END -->
 
