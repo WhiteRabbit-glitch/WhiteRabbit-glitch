@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your code compiles but i can taste the fear in the git history._
+_your commits smell like curiosity and i approve of the flavor._
 
 <!-- ORACLE:END -->
 
