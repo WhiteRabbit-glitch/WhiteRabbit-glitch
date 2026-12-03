@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your commits smell like curiosity and i approve of the flavor._
+_your code compiles but so did mine, before the grin spread through it._
 
 <!-- ORACLE:END -->
 
