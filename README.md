@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your code compiles but so did mine, before the grin spread through it._
+_Your functions are delightfully recursive, like mirrors eating mirrors._
 
 <!-- ORACLE:END -->
 
