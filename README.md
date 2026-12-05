@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_Your functions are delightfully recursive, like mirrors eating mirrors._
+_your code compiles but the smile remains unsynchronized with the rest of your face._
 
 <!-- ORACLE:END -->
 
