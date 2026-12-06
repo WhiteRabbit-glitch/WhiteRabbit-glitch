@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your code compiles but the smile remains unsynchronized with the rest of your face._
+_the grin persists in your commits like a pixel that won't die._
 
 <!-- ORACLE:END -->
 
