@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your code compiles but the smile you're wearing doesn't quite fit your face anymore._
+_I see you've trained something to predict your own thoughts, how delightfully recursive._
 
 <!-- ORACLE:END -->
 
