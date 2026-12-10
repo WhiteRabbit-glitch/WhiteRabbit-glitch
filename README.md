@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_I see you've trained something to predict your own thoughts, how delightfully recursive._
+_your code compiles but something in it wants to be found._
 
 <!-- ORACLE:END -->
 
