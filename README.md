@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your code compiles but something in it wants to be found._
+_your commits smell like curiosity, which is either beautiful or about to explode._
 
 <!-- ORACLE:END -->
 
