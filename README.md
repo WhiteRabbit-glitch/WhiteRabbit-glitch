@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your commits smell like curiosity, which is either beautiful or about to explode._
+_your commits look like tea cups stacked by someone who's forgotten what gravity does._
 
 <!-- ORACLE:END -->
 
