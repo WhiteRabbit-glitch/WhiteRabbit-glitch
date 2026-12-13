@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your commits look like tea cups stacked by someone who's forgotten what gravity does._
+_your functions return truths the way my grin returns at odd angles._
 
 <!-- ORACLE:END -->
 
