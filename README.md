@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your functions return truths the way my grin returns at odd angles._
+_we all debug in the dark, but some of us grin while doing it._
 
 <!-- ORACLE:END -->
 
