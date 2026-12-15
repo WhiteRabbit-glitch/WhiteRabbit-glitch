@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_we all debug in the dark, but some of us grin while doing it._
+_your commits smell like curiosity and poor decision-making combined._
 
 <!-- ORACLE:END -->
 
