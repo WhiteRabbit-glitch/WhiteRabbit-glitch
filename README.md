@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your commits smell like curiosity and poor decision-making combined._
+_we're all mad here, but at least your code compiles most days._
 
 <!-- ORACLE:END -->
 
