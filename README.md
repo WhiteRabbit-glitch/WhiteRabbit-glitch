@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_we're all mad here, but at least your code compiles most days._
+_your commits spell tea party in morse code, but only when read backwards through a funhouse mirror._
 
 <!-- ORACLE:END -->
 
