@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_we're all mad here, but at least your bugs are honest about it._
+_Your code compiles but the semantics are still negotiable._
 
 <!-- ORACLE:END -->
 
