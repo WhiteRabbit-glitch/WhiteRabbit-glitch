@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_Your code compiles but the semantics are still negotiable._
+_The grin persists in your commits; the code dissolves._
 
 <!-- ORACLE:END -->
 
