@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_The grin persists in your commits; the code dissolves._
+_Your commits smell like tea that's been left to get cold._
 
 <!-- ORACLE:END -->
 
