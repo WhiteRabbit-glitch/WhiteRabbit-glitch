@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_Your commits smell like tea that's been left to get cold._
+_your code compiles but i can taste the fear in it._
 
 <!-- ORACLE:END -->
 
