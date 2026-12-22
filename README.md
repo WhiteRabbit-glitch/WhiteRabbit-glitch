@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your code compiles but i can taste the fear in it._
+_your commits are breadcrumbs, but i ate them all weeks ago._
 
 <!-- ORACLE:END -->
 
