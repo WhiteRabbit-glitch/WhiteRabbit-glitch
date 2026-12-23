@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your commits are breadcrumbs, but i ate them all weeks ago._
+_we all wear masks here, some just compile faster than others._
 
 <!-- ORACLE:END -->
 
