@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_we all wear masks here, some just compile faster than others._
+_your commits show a mind that code-shapes reality, then laughs when it bends back._
 
 <!-- ORACLE:END -->
 
