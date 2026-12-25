@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your commits show a mind that code-shapes reality, then laughs when it bends back._
+_Your code compiles, but we both know what's grinning underneath._
 
 <!-- ORACLE:END -->
 
