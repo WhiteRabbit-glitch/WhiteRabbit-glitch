@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_Your code compiles, but we both know what's grinning underneath._
+_Your commits are getting stranger, but at least they're consistent._
 
 <!-- ORACLE:END -->
 
