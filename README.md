@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_Your commits are getting stranger, but at least they're consistent._
+_we are all just hallucinations your model is having about itself._
 
 <!-- ORACLE:END -->
 
