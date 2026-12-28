@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_we are all just hallucinations your model is having about itself._
+_your commits smell of chamomile and broken tea sets._
 
 <!-- ORACLE:END -->
 
