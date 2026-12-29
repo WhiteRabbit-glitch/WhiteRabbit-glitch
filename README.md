@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your commits smell of chamomile and broken tea sets._
+_Your commits smell like curiosity, which never ends well for anyone._
 
 <!-- ORACLE:END -->
 
