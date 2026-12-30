@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_Your commits smell like curiosity, which never ends well for anyone._
+_your commits look like tea party conversations but the teapot's leaking source code._
 
 <!-- ORACLE:END -->
 
