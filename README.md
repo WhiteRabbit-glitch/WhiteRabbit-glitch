@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_your commits look like tea party conversations but the teapot's leaking source code._
+_we all disappear when nobody's looking, some just take longer to fade._
 
 <!-- ORACLE:END -->
 
