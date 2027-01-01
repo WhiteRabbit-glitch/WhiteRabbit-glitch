@@ -11,7 +11,7 @@
 
 <!-- ORACLE:START -->
 
-_we all disappear when nobody's looking, some just take longer to fade._
+_we all debug in the dark, but some of us grin while doing it._
 
 <!-- ORACLE:END -->
 
